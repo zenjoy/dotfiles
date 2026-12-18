@@ -66,8 +66,6 @@ fi
 # see https://github.com/fcambus/ansiweather for installation anc customization
 alias we="ansiweather"
 
-alias lt="localtunnel"
-
 # Easier navigation: .., ..., ...., ....., ~ and -
 alias ..="cd .."
 alias ...="cd ../.."
